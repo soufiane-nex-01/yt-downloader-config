@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "innertube_key": "AIzaSyAOs7W6QJbXKZVQFJZGyHmJkqLsTnUvWxY",
+  "client_version_override": null,
+  "fallback_chain": ["WEB", "ANDROID", "IOS", "TVHTML5", "MWEB"],
+  "po_token_mode": "auto",
+  "max_bitrate_video": 25000000,
+  "max_bitrate_audio": 256000,
+  "audio_format_default": "m4a",
+  "updated_at": "2026-12-10T00:00:00Z"
+}
